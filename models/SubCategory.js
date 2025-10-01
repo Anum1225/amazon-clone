@@ -1,28 +1,33 @@
 import mongoose from "mongoose";
-
 const { ObjectId } = mongoose.Schema;
 
-const subSchema = new mongoose.Schema({
-    name: {
-        type: String,
-        required: true,
-        minlength: [2, "must be atleast 2 characters"],
-        maxlength: [32, "must be atleast 2 characters"],
+const subCategorySchema = new mongoose.Schema(
+    {
+        name: {
+            type: String,
+            required: true,
+            minlength: [2, "must be atleast 2 charcters"],
+            maxlength: [32, "must be atleast 2 charcters"],
+        },
+        slug: {
+            type: String,
+            unique: true,
+            lowercase: true,
+            index: true,
+        },
+        parent: {
+            type: ObjectId,
+            ref: "Category",
+            required: true,
+        },
     },
-    slug: {
-        type: String,
-        unique: true,
-        lowercase: true,
-        index: true,
-    },
-    parent: {
-        type: ObjectId,
-        ref: "Category",
-        required: true,
-    },
+    {
+        timestamps: true,
+    }
+);
 
-});
-
-const SubCategory = mongoose.models.SubCategory || mongoose.model("SubCategory", subSchema);
+const SubCategory =
+    mongoose.models.SubCategory ||
+    mongoose.model("SubCategory", subCategorySchema);
 
 export default SubCategory;

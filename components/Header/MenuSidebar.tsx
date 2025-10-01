@@ -35,11 +35,11 @@ const MenuSideBar = () => {
                         </h3>
                         <ul className="border-b pb-2">
                             <li className="group">
-                                Amazon Music
+                                Martvox Music
                                 <ChevronRightIcon className="group-hover:text-gray-800"  />
                             </li>
                             <li className="group">
-                                Amazon Appstore
+                                Martvox Appstore
                                 <ChevronRightIcon className="group-hover:text-gray-800" />
                             </li>
                         </ul>
@@ -79,7 +79,7 @@ const MenuSideBar = () => {
                                 <ChevronRightIcon className="group-hover:text-gray-800" />
                             </li>
                             <li className="group">
-                                Amazon Live
+                                Martvox Live
                                 <ChevronRightIcon className="group-hover:text-gray-800" />
                             </li>
                         </ul>

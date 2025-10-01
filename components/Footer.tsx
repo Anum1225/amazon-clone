@@ -22,48 +22,48 @@ const Footer = () => {
                     <h5>Get to Know Us</h5>
                     <ul>
                         <li><Link href="/">Blog</Link></li>
-                        <li><Link href="/">About Amazon</Link></li>
+                        <li><Link href="/">About Martvox</Link></li>
                         <li><Link href="/">Investor Relations</Link></li>
-                        <li><Link href="/">Amazon Devices</Link></li>
-                        <li><Link href="/">Amazon Science</Link></li>
+                        <li><Link href="/">Martvox Devices</Link></li>
+                        <li><Link href="/">Martvox Science</Link></li>
                     </ul>
                 </div>
 
                 <div className="link-footer">
                     <h5>Make Money with Us</h5>
                     <ul>
-                        <li><Link href="/">Sell products on Amazon</Link></li>
-                        <li><Link href="/">Sell on Amazon Business</Link></li>
-                        <li><Link href="/">Sell apps on Amazon</Link></li>
+                        <li><Link href="/">Sell products on Martvox</Link></li>
+                        <li><Link href="/">Sell on Martvox Business</Link></li>
+                        <li><Link href="/">Sell apps on Martvox</Link></li>
                         <li><Link href="/">Become an Affiliate</Link></li>
                         <li><Link href="/">Advertise Your Products</Link></li>
                         <li><Link href="/">Self-Publish with Us</Link></li>
-                        <li><Link href="/">Host an Amazon Hub</Link></li>
+                        <li><Link href="/">Host a Martvox Hub</Link></li>
                         <li><Link href="/">See More Make Money with Us</Link></li>
                     </ul>
                 </div>
 
                 <div className="link-footer">
-                    <h5>Amazon Payment Products</h5>
+                    <h5>Martvox Payment Products</h5>
                     <ul>
-                        <li><Link href="/">Amazon Business Card</Link></li>
+                        <li><Link href="/">Martvox Business Card</Link></li>
                         <li><Link href="/">Shop with Points</Link></li>
                         <li><Link href="/">Investor Relations</Link></li>
                         <li><Link href="/">Reload Your Balance</Link></li>
-                        <li><Link href="/">Amazon Currency Converter</Link></li>
+                        <li><Link href="/">Martvox Currency Converter</Link></li>
                     </ul>
                 </div>
 
                 <div className="link-footer">
                     <h5>Let Us Help You</h5>
                     <ul>
-                        <li><Link href="/">Amazon and COVID-19</Link></li>
+                        <li><Link href="/">Martvox and COVID-19</Link></li>
                         <li><Link href="/">Your Account</Link></li>
                         <li><Link href="/">Your Orders</Link></li>
                         <li><Link href="/">Shipping Rates & Policies</Link></li>
                         <li><Link href="/">Returns & Replacements</Link></li>
                         <li><Link href="/">Manage Your Content and Devices</Link></li>
-                        <li><Link href="/">Amazon Assistant</Link></li>
+                        <li><Link href="/">Martvox Assistant</Link></li>
                         <li><Link href="/">Help</Link></li>
                     </ul>
                 </div>
@@ -71,7 +71,7 @@ const Footer = () => {
             </div>
 
             <div className="flex max-md:flex-col items-center bg-amazon-blue_light justify-center py-1">
-                <Image src={amazonLogo} alt="amazon-log" className="object-contain w-20 h-20 md:mr-20" />
+                <Image src={amazonLogo} alt="amazon-logo" className="object-contain w-20 h-20 md:mr-20" />
 
                 <div className="flex items-center space-x-2 max-md:mb-4">
                     <div className="flex space-around border rounded border-slate-400 px-2 py-2 text-xs text-slate-100 cursor-pointer">
@@ -99,13 +99,13 @@ const Footer = () => {
                     <ul className="footer-link-services grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-7 gap-8">
                         <li>
                             <Link href="">
-                                <b>Mazon Music</b>
+                                <b>Martvox Music</b>
                                 <p>Stream millions of songs</p>
                             </Link>
                         </li>
                         <li>
                             <Link href="">
-                                <b>Amazon Global</b>
+                                <b>Martvox Global</b>
                                 <p>Ship Orders Internationally</p>
                             </Link>
                         </li>
@@ -123,13 +123,13 @@ const Footer = () => {
                         </li>
                         <li>
                             <Link href="">
-                                <b>Mazon Music</b>
+                                <b>Martvox Music</b>
                                 <p>Stream millions of songs</p>
                             </Link>
                         </li>
                         <li>
                             <Link href="">
-                                <b>Amazon Global</b>
+                                <b>Martvox Global</b>
                                 <p>Ship Orders Internationally</p>
                             </Link>
                         </li>
@@ -147,13 +147,13 @@ const Footer = () => {
                         </li>
                         <li>
                             <Link href="">
-                                <b>Mazon Music</b>
+                                <b>Martvox Music</b>
                                 <p>Stream millions of songs</p>
                             </Link>
                         </li>
                         <li>
                             <Link href="">
-                                <b>Amazon Global</b>
+                                <b>Martvox Global</b>
                                 <p>Ship Orders Internationally</p>
                             </Link>
                         </li>
@@ -171,13 +171,13 @@ const Footer = () => {
                         </li>
                         <li>
                             <Link href="">
-                                <b>Mazon Music</b>
+                                <b>Martvox Music</b>
                                 <p>Stream millions of songs</p>
                             </Link>
                         </li>
                         <li>
                             <Link href="">
-                                <b>Amazon Global</b>
+                                <b>Martvox Global</b>
                                 <p>Ship Orders Internationally</p>
                             </Link>
                         </li>
@@ -189,7 +189,7 @@ const Footer = () => {
                         </li>               
                         <li>
                             <Link href="">
-                                <b>Amazon Global</b>
+                                <b>Martvox Global</b>
                                 <p>Ship Orders Internationally</p>
                             </Link>
                         </li>
@@ -207,7 +207,7 @@ const Footer = () => {
                         </li>
                         <li>
                             <Link href="">
-                                <b>Amazon Global</b>
+                                <b>Martvox Global</b>
                                 <p>Ship Orders Internationally</p>
                             </Link>
                         </li>
@@ -233,7 +233,7 @@ const Footer = () => {
                         </li>
                     </ul>
                     <h6 className="text-xs text-slate-300 mt-1">
-                        © 1996-2023, Amazon.com, Inc. or its affiliates
+                        © 1996-2023, Martvox.com, Inc. or its affiliates
                     </h6>
                 </div>
             </div>

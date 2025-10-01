@@ -9,23 +9,23 @@ const handler = nc().use(auth);
 
 handler.post(async (req, res) => {
     try {
-        db.connectDb;
+        await db.connectDb();
         const promises = req.body.products.map( async(p) => {
             let productDb = await Product.findById(p._id).lean();
             let originalPrice = Number(productDb.subProducts[p.style].sizes.find((x) => x.size == p.size).price);
-            let quantity = Number(productDb.subProducts[p.style].sizes.find((x) => x.size == x.size).qty);
+            let quantity = Number(productDb.subProducts[p.style].sizes.find((x) => x.size == p.size).qty);
             let discount = Number(productDb.subProducts[p.style].discount);
             console.log('price', originalPrice)
             return {
                 ...p,
                 priceBefore: originalPrice,
-                price: discount > 0 ? Number((originalPrice - (originalPrice / discount)).toFixed(2)) : originalPrice,
+                price: discount > 0 ? Number((originalPrice - (originalPrice * discount / 100)).toFixed(2)) : originalPrice,
                 quantity: quantity,
-                shippingFee: productDb.shipping,
+                shipping: productDb.shipping,
             }
         });
         const data = await Promise.all(promises);
-        db.disconnectDb();
+        await db.disconnectDb();
 
         return res
             .status(200)

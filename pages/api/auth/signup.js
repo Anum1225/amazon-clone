@@ -3,9 +3,6 @@ import db from "../../../utils/db";
 import { validateEmail } from "../../../utils/validation";
 import User from "../../../models/User";
 import bcrypt from "bcrypt";
-import { createActivationToken } from "../../../utils/tokens";
-import { sendEmail } from "../../../utils/sendEmails";
-import { activateEmailTemplate } from "../../../emails/activateEmailTemplate";
 
 const handler = nc();
 
@@ -37,19 +34,12 @@ handler.post(async (req, res) => {
             name,
             email,
             password: cryptedPassword,
+            emailVerified: true
         });
-        const addedUser = await newUser.save();
-
-        const activation_token = createActivationToken({
-            id: addedUser._id.toString(),
-        });
-
-        const url = `${process.env.BASE_URL}/activate/${activation_token}`;
-
-        sendEmail(email, url,"", "Activate your account", activateEmailTemplate);
+        await newUser.save();
 
         await db.disconnectDb();
-        res.json({ message: "Register success! please activate your email to start."})
+        res.json({ message: "Register success! You can now sign in."})
 
     } catch (error) {
         res.status(500).json({ message: error.message });

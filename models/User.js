@@ -1,22 +1,20 @@
 import mongoose from "mongoose";
-// import userImageDefault from "../public/assets/images/user-image-default.jpg";
-const { ObjectId } = mongoose.Schema;
 
 const userSchema = new mongoose.Schema(
     {
         name: {
             type: String,
-            required: "please enter your full name",
+            required: "Please enter your full name.",
         },
         email: {
             type: String,
-            required: "please enter your email address",
+            required: "Please enter your email address.",
             trim: true,
             unique: true,
         },
         password: {
             type: String,
-            required: "please enter a password",
+            required: "Please enter a password.",
         },
         role: {
             type: String,
@@ -24,7 +22,8 @@ const userSchema = new mongoose.Schema(
         },
         image: {
             type: String,
-            default: "https://i.im.ge/2023/04/25/Lg2cWX.user-image-default.jpg",
+            default:
+                "https://res.cloudinary.com/dmhcnhtng/image/upload/v1664642478/992490_b0iqzq.png",
         },
         emailVerified: {
             type: Boolean,
@@ -69,10 +68,10 @@ const userSchema = new mongoose.Schema(
                 },
             },
         ],
-        whishlist: [
+        wishlist: [
             {
                 product: {
-                    type: ObjectId,
+                    type: mongoose.Schema.Types.ObjectId,
                     ref: "Product",
                 },
                 style: {

@@ -1,25 +1,26 @@
 import mongoose from "mongoose";
 
-const { ObjectId } = mongoose.Schema;
-
-const CategorySchema = new mongoose.Schema({
-    name:{
-        type: String,
-        required: true,
-        minlength: [2, "must be atleast 2 characters"],
-        maxlength: [32, "must be atleast 2 characters"],
+const categorySchema = new mongoose.Schema(
+    {
+        name: {
+            type: String,
+            required: true,
+            minlength: [2, "must be atleast 2 charcters"],
+            maxlength: [32, "must be atleast 2 charcters"],
+        },
+        slug: {
+            type: String,
+            unique: true,
+            lowercase: true,
+            index: true,
+        },
     },
-    slug: {
-        type: String,
-        unique: true,
-        lowercase: true,
-        index: true
-    },
+    {
+        timestamps: true,
+    }
+);
 
-}, {
-    timestamps: true
-});
-
-const Category = mongoose.models.Category || mongoose.model("Category", CategorySchema);
+const Category =
+    mongoose.models.Category || mongoose.model("Category", categorySchema);
 
 export default Category;

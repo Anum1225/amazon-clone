@@ -28,7 +28,7 @@ const CartPage = ({ cart }: any) => {
                     products: cart.cartItems,
                 });
                 dispatch(updateCart(data));
-                // console.log("update cart > ", data);
+                setSelected(data);
             };
             if (cart.cartItems.length > 0) {
                 update();

@@ -159,7 +159,7 @@ const RegisterPage = ({ providers }: any) => {
                 </div>
 
                 <p className="text-xs my-2">
-                    {"By continuing, you agree to Amazon's Conditions of Use and Privacy Notice."}
+                    {"By continuing, you agree to Martvox's Conditions of Use and Privacy Notice."}
                 </p>
 
                 
@@ -182,7 +182,7 @@ const RegisterPage = ({ providers }: any) => {
                                 className="flex bg-white items-center w-full p-2 rounded-xl border mt-3 lg:mt-1 mx-2 cursor-pointer"
                             >
                                 <Image
-                                    src={`/../public/assets/images/${provider.id}.png`}
+                                    src={`/assets/images/${provider.id}.png`}
                                     alt={provider.name}
                                     width={28}
                                     height={28}

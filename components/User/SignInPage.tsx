@@ -120,7 +120,7 @@ const SignInPage = ({ providers, csrfToken, callbackUrl }: any) => {
 
                     <p className="text-xs mt-2">
                         {
-                            "By continuing, you agree to Amazon's Conditions of Use and Privacy Notice."
+                            "By continuing, you agree to Martvox's Conditions of Use and Privacy Notice."
                         }
                     </p>
                     <div className="flex">
@@ -141,7 +141,7 @@ const SignInPage = ({ providers, csrfToken, callbackUrl }: any) => {
                                     className="flex bg-white items-center w-full p-2 rounded-xl border mt-3 md:mt-1 mx-2 cursor-pointer"
                                 >
                                     <Image
-                                        src={`/../public/assets/images/${provider.id}.png`}
+                                        src={`/assets/images/${provider.id}.png`}
                                         alt={provider.name}
                                         width={28}
                                         height={28}
@@ -193,13 +193,13 @@ const SignInPage = ({ providers, csrfToken, callbackUrl }: any) => {
                 before:left-1 before:top-[50%] before:absolute before:bg-slate-200 before:h-[1px] before:w-[20%] sm:before:w-[25%] md:before:w-[31%]
                 after:right-1 after:top-[50%] after:absolute after:bg-slate-200 after:h-[1px] after:w-[20%] sm:after:w-[25%] md:after:w-[31%]"
                     >
-                        New to Amazon?
+                        New to Martvox?
                     </span>
                     <Link
                         href="/auth/register"
                         className="flex items-center justify-center w-full mt-4 button-orange  py-[0.5rem] text-sm text-gray-900 active:from-amazon-orange active:to-yellow-200 "
                     >
-                        Create your Amazon account
+                        Create your Martvox account
                     </Link>
                 </div>
             </div>

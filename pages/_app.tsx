@@ -1,4 +1,5 @@
 import "@/styles/globals.css";
+import "leaflet/dist/leaflet.css";
 import type { AppProps } from "next/app";
 import { Inter } from "next/font/google";
 import { Provider } from "react-redux";

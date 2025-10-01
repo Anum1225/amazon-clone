@@ -1,3 +1,4 @@
+import React from "react";
 import { MenuItem, TextField } from "@mui/material";
 import { ErrorMessage, useField } from "formik";
 
@@ -22,7 +23,7 @@ const SingularSelect = ({data, handleChange, placeholder, ...rest}: any) => {
                     No Selected / empty
                 </MenuItem>
                 {data.map((option: any) => (
-                    <MenuItem key={option._id} value={option.name}>
+                    <MenuItem key={option.code} value={option.name}>
                         {option.name}
                     </MenuItem>
                 ))}
